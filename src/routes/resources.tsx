@@ -10,7 +10,7 @@ export const Route = createFileRoute("/resources")({
       {
         name: "description",
         content:
-          "Guides, articles, and clinical education from KIAN Therapeutics. A home for blogs and other information on physician-supervised peptide therapy.",
+          "Guides, articles, and clinical education from KIAN Therapeutics. A home for blogs and other information on physician-supervised GLP therapy.",
       },
       { property: "og:title", content: "Resources — KIAN Therapeutics" },
       {
@@ -41,7 +41,7 @@ const RESOURCES: ResourceLink[] = [
     kind: "Guide",
     title: "Wellness Compounding Guide",
     summary:
-      "A private selection of peptides and compounds, with notes on what each is used for under physician supervision.",
+      "An overview of GLP-1, GLP-2, and GLP-3 pathways and how they are used under physician supervision.",
     to: "/",
     hash: "compendium",
   },
@@ -49,14 +49,14 @@ const RESOURCES: ResourceLink[] = [
     kind: "FAQ",
     title: "Frequently Asked Questions",
     summary:
-      "Carmen Teresa Ramirez, M.D. on how peptides differ from other treatments, how a protocol is chosen, and why compounding should stay under a physician.",
+      "Carmen Teresa Ramirez, M.D. on GLP-directed care, how a protocol is chosen, and why compounding should stay under a physician.",
     to: "/faq",
   },
   {
     kind: "Guide",
     title: "How a consultation works",
     summary:
-      "What to expect when you connect with a provider to review goals, labs, and a personalized peptide program.",
+      "What to expect when you connect with a provider to review goals, labs, and a personalized GLP program.",
     to: "/consultation",
   },
 ];

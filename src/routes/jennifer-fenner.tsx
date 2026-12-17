@@ -10,7 +10,7 @@ export const Route = createFileRoute("/jennifer-fenner")({
       {
         name: "description",
         content:
-          "Meet Jennifer Fenner and Shane Shuckerow, wellness consultants at KIAN Privé. Personalize your peptide protocol with expert guidance.",
+          "Meet Jennifer Fenner and Shane Shuckerow, wellness consultants at KIAN Privé. Personalize your GLP protocol with expert guidance.",
       },
       {
         property: "og:title",
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/jennifer-fenner")({
       {
         property: "og:description",
         content:
-          "Meet Jennifer Fenner and Shane Shuckerow, wellness consultants at KIAN Privé. Personalize your peptide protocol with expert guidance.",
+          "Meet Jennifer Fenner and Shane Shuckerow, wellness consultants at KIAN Privé. Personalize your GLP protocol with expert guidance.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/jennifer-fenner" },
@@ -78,16 +78,16 @@ function JenniferFenner() {
                 Jennifer Fenner
               </h2>
               <p className="mt-1 text-sm italic text-foreground/75">
-                Certified Peptide Consultant, KIAN Privé
+                Certified GLP Consultant, KIAN Privé
               </p>
             </div>
 
             <div>
               <p className="text-sm leading-relaxed text-foreground/85">
-                Jennifer Fenner is a Certified Peptide Consultant with KIAN Privé and a graduate of Dr. William Seeds' peptide education program. She is passionate about bridging the gap between cutting-edge peptide therapies and evidence-informed wellness through education, personalized guidance, and a whole-person approach to health.
+                Jennifer Fenner is a Certified GLP Consultant with KIAN Privé and a graduate of Dr. William Seeds' metabolic education program. She is passionate about bridging the gap between cutting-edge GLP therapies and evidence-informed wellness through education, personalized guidance, and a whole-person approach to health.
               </p>
               <p className="mt-4 text-sm leading-relaxed text-foreground/85">
-                With a background in peptide education, fitness, nutrition, biohacking, yoga, Reiki, and sound healing, Jennifer helps clients optimize recovery, metabolic health, healthy aging, body composition, cognitive performance, and overall well-being. She believes that lasting results come from combining science-backed therapies with sustainable lifestyle habits.
+                With a background in GLP and metabolic education, fitness, nutrition, biohacking, yoga, Reiki, and sound healing, Jennifer helps clients optimize recovery, metabolic health, healthy aging, body composition, cognitive performance, and overall well-being. She believes that lasting results come from combining science-backed therapies with sustainable lifestyle habits.
               </p>
               <p className="mt-4 text-sm leading-relaxed text-foreground/85">
                 At KIAN Privé, Jennifer's mission is to simplify complex science, empower informed health decisions, and support clients on their journey toward living healthier, stronger, and more vibrant lives.

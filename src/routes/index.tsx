@@ -4,14 +4,16 @@ import { AlertTriangle, ArrowUp, Stethoscope } from "lucide-react";
 
 const kianLogo = "/assets/kian-prive-logo.png";
 const wellnessCouple = "/assets/wellness-couple.jpg";
-const peptidesHero = "/assets/peptides-hero.jpg";
+const glpHero = "/assets/peptides-hero.jpg";
 const physicianTablet = "/assets/physician-tablet.png";
 const catGlp1 = "/assets/cat-glp1.jpg";
-const catRegeneration = "/assets/cat-regeneration-body.jpg";
-const catGh = "/assets/cat-gh.jpg";
-const catCognitive = "/assets/cat-cognitive.jpg";
-const catHormonal = "/assets/cat-hormonal.jpg";
-const catCellular = "/assets/cat-cellular.jpg";
+
+const GLP_GUIDE_ITEMS = [
+  { name: "GLP 1", desc: "Receptor agonist used for appetite regulation, glycemic control, and sustained weight reduction." },
+  { name: "GLP 2", desc: "Dual agonist offering enhanced metabolic and weight-loss effects versus single-pathway therapy alone." },
+  { name: "GLP 3", desc: "Investigational triple agonist targeting significant fat loss and metabolic remodeling." },
+  { name: "Cagrilintide", desc: "Long-acting amylin analogue that enhances satiety and complements GLP-1 therapy." },
+] as const;
 
 
 
@@ -74,7 +76,7 @@ function Index() {
           Curated Wellness Technology
         </h1>
         <p className="mt-4 max-w-md text-center text-sm leading-relaxed text-foreground/80 sm:text-base">
-          A private selection for discerning members. Browse the Wellness Compounding Guide to learn about each peptide and compound.
+          A private selection for discerning members. Explore physician-supervised GLP-1, GLP-2, and GLP-3 protocols tailored to your goals.
         </p>
 
         <WellnessJourney />
@@ -85,7 +87,7 @@ function Index() {
 
         <WellnessCompoundingHero />
 
-        <PeptideGlossary />
+        <GlpTherapyGuide />
 
         <div className="mt-16 h-px w-24 bg-primary/40" />
         <p
@@ -108,8 +110,8 @@ function WellnessCompoundingHero() {
       <div className="relative w-full overflow-hidden rounded-2xl shadow-[0_10px_40px_-20px_rgba(160,130,70,0.45)]">
         <div className="relative min-h-[240px] sm:min-h-[320px] md:min-h-[400px]">
           <img
-            src={peptidesHero}
-            alt="Peptide vial and injectable pen on a cream marble surface"
+            src={glpHero}
+            alt="GLP therapy injectable on a cream marble surface"
             width={1344}
             height={672}
             loading="lazy"
@@ -125,7 +127,7 @@ function WellnessCompoundingHero() {
               Wellness Compounding Guide
             </h2>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-white/90 sm:text-base">
-              A brief description of each peptide and compound in the collection.
+              An overview of GLP-focused metabolic protocols available under physician supervision.
             </p>
           </div>
         </div>
@@ -133,96 +135,6 @@ function WellnessCompoundingHero() {
       <MedicalDisclaimer className="mt-6 w-full sm:mt-8" />
     </section>
   );
-}
-
-
-type Entry = { name: string; desc: string; alias?: string };
-type Group = { title: string; image: string; items: Entry[] };
-
-const GLOSSARY: Group[] = [
-  {
-    title: "Weight Loss and Metabolic",
-    image: catGlp1,
-    items: [
-      { name: "GLP 1", desc: "Receptor agonist used for appetite regulation, glycemic control, and sustained weight reduction." },
-      { name: "GLP 2", desc: "Dual agonist offering enhanced metabolic and weight-loss effects versus single-pathway therapy alone." },
-      { name: "GLP 3", desc: "Investigational triple agonist targeting significant fat loss and metabolic remodeling." },
-      { name: "Cagrilintide", desc: "Long-acting amylin analogue that enhances satiety and complements metabolic therapy." },
-      { name: "Tesofensine", desc: "Monoamine reuptake inhibitor studied for appetite suppression and weight loss." },
-      { name: "SLU-PP-332", desc: "ERR agonist that mimics exercise-like metabolic effects, supporting endurance and fat oxidation." },
-      { name: "BAM15", desc: "Mitochondrial uncoupler that increases energy expenditure without stimulant effects." },
-      { name: "5-Amino-1MQ (5-AMP)", alias: "5-Amino", desc: "NNMT inhibitor supporting fat metabolism, muscle preservation, and cellular energy balance." },
-    ],
-  },
-  {
-    title: "Regeneration & Repair",
-    image: catRegeneration,
-    items: [
-      { name: "BPC-157", desc: "Body-protective compound promoting tendon, ligament, gut, and vascular healing." },
-      { name: "TB-500 (Thymosin β4)", desc: "Supports tissue repair, inflammation modulation, and cellular migration for recovery." },
-      { name: "KPV", desc: "Tripeptide with anti-inflammatory and gut-soothing properties." },
-      { name: "GHK-Cu", desc: "Copper peptide supporting skin remodeling, hair, wound healing, and anti-aging pathways." },
-      { name: "KLOW Blend", desc: "Combination of KPV, GHK-Cu, TB-500, and BPC-157 for systemic recovery and repair." },
-    ],
-  },
-  {
-    title: "Growth Hormone Axis",
-    image: catGh,
-    items: [
-      { name: "CJC-1295", desc: "GHRH analogue that elevates baseline growth hormone and IGF-1 output." },
-      { name: "Ipamorelin", desc: "Selective ghrelin/GH secretagogue with minimal impact on cortisol or prolactin." },
-      { name: "Sermorelin", desc: "GHRH fragment that stimulates the pituitary's natural GH pulse." },
-      { name: "Tesamorelin", desc: "GHRH analogue clinically shown to reduce visceral adipose tissue." },
-      { name: "Ibutamoren (MK-677)", desc: "Oral ghrelin mimetic that raises GH and IGF-1, supporting sleep, recovery, and lean mass." },
-      { name: "IGF-1 LR3", alias: "IGF-LR3", desc: "Long-acting IGF-1 analogue promoting cellular growth and muscle hypertrophy." },
-    ],
-  },
-  {
-    title: "Cognitive, Sleep & Longevity",
-    image: catCognitive,
-    items: [
-      { name: "DSIP", desc: "Delta sleep-inducing peptide supporting deep sleep architecture and stress resilience." },
-      { name: "Epithalon", desc: "Pineal peptide studied for telomere support, circadian rhythm, and longevity." },
-      { name: "Pinealon", desc: "Short peptide targeting neuronal protection and cognitive resilience." },
-      { name: "Selank", desc: "Anxiolytic peptide supporting calm focus without sedation." },
-      { name: "Semax", desc: "Nootropic peptide enhancing focus, memory, and neuroprotection." },
-      { name: "PE22-28", desc: "Peptide investigated for mood support and depressive symptom relief." },
-      { name: "Dihexa", desc: "Angiotensin-derived nootropic supporting synapse formation and cognition." },
-    ],
-  },
-  {
-    title: "Hormonal & Sexual Health",
-    image: catHormonal,
-    items: [
-      { name: "Gonadorelin", desc: "GnRH analogue used to maintain endogenous testosterone and fertility signaling." },
-      { name: "Kisspeptin", desc: "Master regulator of the reproductive axis, stimulating LH/FSH release." },
-      { name: "PT-141 (Bremelanotide)", desc: "Melanocortin agonist for libido and sexual arousal in men and women." },
-      { name: "Melanotan I / II", desc: "Melanocortin peptides supporting pigmentation; MT-II also influences libido." },
-    ],
-  },
-  {
-    title: "Cellular, Immune & Mitochondrial",
-    image: catCellular,
-    items: [
-      { name: "MOTS-c", desc: "Mitochondrial-derived peptide supporting metabolic flexibility and insulin sensitivity." },
-      { name: "SS-31 (Elamipretide)", desc: "Mitochondria-targeted peptide protecting cardiolipin and cellular energy output." },
-      { name: "Thymosin α-1", alias: "Thymosin A-1", desc: "Immune-modulating peptide supporting T-cell function and resilience." },
-      { name: "AOD-9604", desc: "GH fragment focused on lipolysis without affecting blood glucose." },
-      { name: "NAD+", desc: "Coenzyme central to energy production, DNA repair, and cellular longevity." },
-      { name: "Glutathione", desc: "Master antioxidant supporting detoxification and cellular defense." },
-      { name: "Methylcobalamin (B12)", desc: "Bioactive B12 supporting energy, methylation, and neurological function." },
-      { name: "Glycine", desc: "Amino acid buffer improving solution stability, sleep quality, and metabolic support." },
-      { name: "Lipo-B", desc: "Methionine, inositol, choline & B12 blend supporting fat metabolism and liver function." },
-      { name: "Ondansetron", desc: "5-HT3 antagonist used to manage nausea, often paired with GLP-1 therapy." },
-    ],
-  },
-];
-
-function slugify(title: string): string {
-  return title
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
 }
 
 
@@ -305,7 +217,7 @@ const JOURNEY_STEPS = [
   {
     number: "02",
     title: "PERSONALIZE WELLNESS PLAN",
-    desc: "Your provider and physician review your assessment and provide a physician-recommended wellness plan with targeted peptides, dosing, and lifestyle guidance aligned to your goals.",
+    desc: "Your provider and physician review your assessment and provide a physician-recommended wellness plan with targeted GLP protocols, dosing, and lifestyle guidance aligned to your goals.",
   },
   {
     number: "03",
@@ -457,8 +369,8 @@ function CompoundTherapy() {
           Compound Therapy
         </h2>
         <p className="mt-4 max-w-2xl text-center text-sm leading-relaxed text-foreground/80 sm:text-base">
-          GLP-1 and peptide protocols are prescribed as part of a wellness plan. They are not sold in the KIAN retail
-          shop. Browse the compounding guide below, then connect with a provider to begin.
+          GLP-1, GLP-2, and GLP-3 protocols are prescribed as part of a wellness plan. They are not sold in the KIAN retail
+          shop. Review the GLP overview below, then connect with a provider to begin.
         </p>
       </div>
 
@@ -497,7 +409,7 @@ function CompoundTherapy() {
       <article className="mt-4 rounded-xl border border-primary/20 bg-card/60 p-5 shadow-[0_10px_30px_-20px_rgba(160,130,70,0.35)] sm:p-6">
         <p className="text-[11px] uppercase tracking-[0.18em] text-primary">Consultation</p>
         <p className="mt-2 text-sm leading-relaxed text-foreground/85">
-          Peptide optimization consultation from $100. Member pricing is confirmed after approval. Route and dose are
+          GLP optimization consultation from $100. Member pricing is confirmed after approval. Route and dose are
           selected only after evaluation.
         </p>
         <ul className="mt-3 list-disc space-y-1 pl-5 text-sm text-foreground/80">
@@ -599,7 +511,7 @@ function MedicalDisclaimer({
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-foreground/80">
               The Wellness Compounding Guide is provided for educational and informational purposes only. It is not intended as
-              medical advice, diagnosis, or treatment recommendations. Peptide therapies should only be pursued under
+              medical advice, diagnosis, or treatment recommendations. GLP therapies should only be pursued under
               the guidance of a qualified, licensed healthcare professional who can evaluate your individual health
               history and goals. Individual results may vary, and not all compounds are appropriate for every person.
             </p>
@@ -614,138 +526,57 @@ function MedicalDisclaimer({
   );
 }
 
-function PeptideGlossary() {
-  const [activeId, setActiveId] = useState<string>(() => slugify(GLOSSARY[0].title));
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveId(entry.target.id);
-          }
-        });
-      },
-      { rootMargin: "-15% 0px -70% 0px" }
-    );
-
-    GLOSSARY.forEach((group) => {
-      const id = slugify(group.title);
-      const el = document.getElementById(id);
-      if (el) observer.observe(el);
-    });
-
-    return () => observer.disconnect();
-  }, []);
-
-  const scrollToGroup = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  };
-
+function GlpTherapyGuide() {
   return (
-    <section className="mt-2 w-full pb-10 pt-2 sm:mt-4 sm:pb-20 sm:pt-4">
-      <div>
-        {/* Mobile category strip */}
-        <div className="mt-6 overflow-x-auto overscroll-x-contain lg:hidden">
-          <div className="flex gap-2 px-1 pb-2">
-            {GLOSSARY.map((group) => {
-              const id = slugify(group.title);
-              return (
-                <button
-                  key={id}
-                  onClick={() => scrollToGroup(id)}
-                  className="min-h-11 shrink-0 rounded-full border border-primary/30 bg-card px-4 py-2.5 text-xs tracking-wide text-foreground transition-colors hover:border-primary/60 hover:bg-primary/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-                  style={{ fontFamily: '"Cormorant Garamond", serif' }}
-                >
-                  {group.title}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-
-        <div className="mt-8 grid gap-6 sm:mt-10 sm:gap-8 lg:mt-14 lg:grid-cols-[170px_1fr]">
-          {/* Desktop sticky sidebar */}
-          <aside className="hidden lg:block">
-            <nav className="sticky top-24 space-y-1">
-              {GLOSSARY.map((group) => {
-                const id = slugify(group.title);
-                const active = id === activeId;
-                return (
-                  <button
-                    key={id}
-                    onClick={() => scrollToGroup(id)}
-                    className={`group flex w-full items-center justify-between rounded-lg px-3 py-2 text-left text-sm transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background ${
-                      active
-                        ? "bg-primary/10 text-foreground"
-                        : "text-foreground/70 hover:bg-primary/5 hover:text-foreground"
-                    }`}
-                    style={{ fontFamily: '"Cormorant Garamond", serif' }}
-                  >
-                    <span>{group.title}</span>
-                    <span
-                      className={`h-1.5 w-1.5 rounded-full transition-colors ${
-                        active ? "bg-primary" : "bg-transparent group-hover:bg-primary/40"
-                      }`}
-                    />
-                  </button>
-                );
-              })}
-            </nav>
-          </aside>
-
-          {/* Content */}
-          <div className="space-y-10 sm:space-y-16">
-            {GLOSSARY.map((group) => (
-              <div key={group.title} id={slugify(group.title)} className="scroll-mt-24 sm:scroll-mt-28">
-                <div className="relative mb-6 overflow-hidden rounded-2xl border border-primary/20 shadow-[0_20px_50px_-30px_rgba(160,130,70,0.5)]">
-                  <img
-                    src={group.image}
-                    alt={`${group.title} — KIAN Privé category`}
-                    loading="lazy"
-                    width={1024}
-                    height={1024}
-                    className="h-40 w-full object-cover sm:h-56"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-background/85 via-background/30 to-transparent" />
-                  <h3
-                    className="absolute inset-x-0 bottom-0 px-5 pb-4 text-sm uppercase tracking-[0.2em] text-foreground sm:text-base sm:tracking-[0.4em]"
-                    style={{ fontFamily: '"Cormorant Garamond", serif' }}
-                  >
-                    {group.title}
-                  </h3>
-                </div>
-                <div className="h-px w-12 bg-primary/30" />
-                <dl className="mt-6 grid gap-4 sm:gap-5 sm:grid-cols-2">
-                  {group.items.map((item) => (
-                    <div
-                      key={item.name}
-                      className="flex flex-col rounded-xl border border-primary/20 bg-card/60 p-4 shadow-[0_10px_30px_-20px_rgba(160,130,70,0.35)] sm:p-5"
-                    >
-                      <dt
-                        className="text-lg text-foreground"
-                        style={{ fontFamily: '"Cormorant Garamond", serif' }}
-                      >
-                        {item.name}
-                      </dt>
-                      <dd className="mt-2 flex-grow text-sm leading-relaxed text-foreground/80">
-                        {item.desc}
-                      </dd>
-                    </div>
-                  ))}
-                </dl>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <p className="mt-14 text-center text-xs italic text-foreground/70">
-          For educational reference only. Not medical advice. Availability and Rx status vary by product.
+    <section className="mt-8 w-full pb-10 sm:pb-16">
+      <div className="flex flex-col items-center">
+        <div className="h-px w-24 bg-primary/40" />
+        <h2
+          className="mt-8 text-center text-2xl text-foreground sm:text-3xl"
+          style={{ fontFamily: '"Cormorant Garamond", serif' }}
+        >
+          GLP Therapy Overview
+        </h2>
+        <p className="mt-4 max-w-2xl text-center text-sm leading-relaxed text-foreground/80 sm:text-base">
+          Educational reference for GLP-1, GLP-2, and GLP-3 metabolic pathways prescribed under physician supervision.
         </p>
       </div>
+
+      <div className="relative mt-8 overflow-hidden rounded-2xl border border-primary/20 shadow-[0_20px_50px_-30px_rgba(160,130,70,0.5)]">
+        <img
+          src={catGlp1}
+          alt="GLP and metabolic wellness — KIAN Privé"
+          loading="lazy"
+          width={1024}
+          height={512}
+          className="h-40 w-full object-cover sm:h-56"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/40 to-transparent" />
+        <p
+          className="absolute inset-x-0 bottom-0 px-5 pb-5 text-sm uppercase tracking-[0.2em] text-foreground sm:text-base"
+          style={{ fontFamily: '"Cormorant Garamond", serif' }}
+        >
+          Weight Loss &amp; Metabolic
+        </p>
+      </div>
+
+      <dl className="mt-8 grid gap-4 sm:grid-cols-2">
+        {GLP_GUIDE_ITEMS.map((item) => (
+          <div
+            key={item.name}
+            className="flex flex-col rounded-xl border border-primary/20 bg-card/60 p-4 shadow-[0_10px_30px_-20px_rgba(160,130,70,0.35)] sm:p-5"
+          >
+            <dt className="text-lg text-foreground" style={{ fontFamily: '"Cormorant Garamond", serif' }}>
+              {item.name}
+            </dt>
+            <dd className="mt-2 flex-grow text-sm leading-relaxed text-foreground/80">{item.desc}</dd>
+          </div>
+        ))}
+      </dl>
+
+      <p className="mt-10 text-center text-xs italic text-foreground/70">
+        For educational reference only. Not medical advice. Availability and Rx status vary by product.
+      </p>
     </section>
   );
 }

@@ -11,7 +11,7 @@ export const Route = createFileRoute("/consultation")({
       {
         name: "description",
         content:
-          "Complete the Wellness Goals Questionnaire to book a consultation with a Certified Peptide Consultant at KIAN Privé.",
+          "Complete the Wellness Goals Questionnaire to book a consultation with a Certified GLP Consultant at KIAN Privé.",
       },
       { property: "og:title", content: "Book a Consultation | KIAN Privé" },
       {

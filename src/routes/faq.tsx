@@ -10,7 +10,7 @@ export const Route = createFileRoute("/faq")({
       {
         name: "description",
         content:
-          "Expert peptide therapy Q&A with Carmen Teresa Ramirez, M.D., M.Sc., M.B.A., Board Certified Neurologist.",
+          "Expert GLP therapy Q&A with Carmen Teresa Ramirez, M.D., M.Sc., M.B.A., Board Certified Neurologist.",
       },
       {
         property: "og:title",
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/faq")({
       {
         property: "og:description",
         content:
-          "Expert peptide therapy Q&A with Carmen Teresa Ramirez, M.D., M.Sc., M.B.A., Board Certified Neurologist.",
+          "Expert GLP therapy Q&A with Carmen Teresa Ramirez, M.D., M.Sc., M.B.A., Board Certified Neurologist.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/faq" },
@@ -37,53 +37,38 @@ type QA = {
 
 const FAQS: QA[] = [
   {
-    question:
-      "In simple terms, what are peptides and how do they differ from other treatments you may prescribe as a neurologist?",
+    question: "What are GLP-1, GLP-2, and GLP-3 therapies?",
     answer:
-      "Peptides are short chains of amino acids — the building blocks of protein — that act as signaling molecules throughout the body. Think of them as the body's internal messaging system: they tell cells what to do, when to repair, how to respond to stress, and how to regulate hormones and inflammation. What makes them distinct from many conventional treatments is their precision. Rather than broadly suppressing or stimulating a system, peptides communicate with specific receptors to encourage the body's own healing and regulatory processes. As a neurologist, that specificity is incredibly valuable — we can target neuroprotection, inflammation, or cognitive function without the broad side-effect profiles we often see with pharmaceutical drugs.",
+      "These refer to GLP signaling pathways that help regulate metabolism, appetite, blood sugar, and related wellness goals. GLP-1 agonists are widely used for glycemic control and weight management; GLP-2 and related metabolic pathways may be considered when clinically appropriate. All protocols through KIAN Privé are individualized after physician review of your history and labs.",
   },
   {
     question:
-      "What first sparked your interest in peptide therapy, and how has that evolved throughout your career?",
+      "What sparked your interest in physician-supervised metabolic and GLP-directed care?",
     answer:
-      "On a personal note, in 2012 I presented with severe fatigue, knee swelling, and elevated inflammatory markers. I did not fit into a distinct autoimmune category and was treated as seronegative inflammatory arthritis. After a few years of being started on immunomodulatory therapy, I saw no meaningful change in the joint pain, fatigue, or degree of inflammation beyond modest improvements. I began using peptides to decrease my level of inflammation — and I have not experienced the degree of joint swelling I once had, and no longer suffer from pain or the intermittent cycles of fatigue that once significantly impacted my quality of life. That personal journey transformed my clinical curiosity into conviction. It deepened my commitment to understanding peptide science and exploring its applications for patients who, like me, had not found adequate relief through conventional pathways.",
+      "As a neurologist, I have long focused on inflammation, energy, and resilience — factors that intersect deeply with metabolic health. Over the years I have seen patients struggle with fatigue, weight, and inflammatory burden despite conventional approaches. Supervised GLP-focused protocols, combined with nutrition, movement, and careful monitoring, offer a structured way to address metabolic goals with clinical oversight.",
   },
   {
     question:
-      "From your clinical experience, what makes peptides particularly beneficial — and where have you seen the most compelling results?",
+      "Where have you seen the most compelling results with GLP-directed protocols?",
     answer:
-      "The most compelling results I've witnessed have been in patients dealing with traumatic brain injury, cognitive decline, and chronic neuroinflammation. Peptides like BPC-157 and Semax have shown remarkable potential in supporting neuronal repair and reducing inflammatory markers. What's exciting from a neurological standpoint is that some peptides appear to cross the blood-brain barrier and act directly on central nervous system tissue — which is a significant frontier in brain health. Beyond neurology, I've seen patients report improvements in energy, sleep quality, body composition, and immune resilience, which reflects how interconnected these signaling pathways truly are.",
+      "The strongest outcomes I observe are in patients pursuing sustainable weight and metabolic goals under close medical supervision — improved appetite regulation, glycemic stability, and body-composition changes when protocols are titrated thoughtfully and paired with lifestyle support. Results vary; candidacy and dosing are determined individually.",
+  },
+  {
+    question: "How do you determine the right GLP protocol for a specific patient?",
+    answer:
+      "It begins with history, symptoms, medications, and relevant labs. We clarify goals, screen contraindications, and select an appropriate GLP pathway and titration schedule. Follow-up visits adjust dose and supportive therapies as needed. This is never one-size-fits-all.",
+  },
+  {
+    question: "What happens in the body when GLP receptor agonist therapy is used?",
+    answer:
+      "GLP agonists mimic or extend natural gut hormone signaling that slows gastric emptying, supports insulin response, and communicates satiety to the brain. Effects depend on the specific agent, dose, and individual physiology — which is why physician titration and monitoring matter.",
   },
   {
     question:
-      "Every patient is unique. How do you determine which peptide — or combination — is right for a specific patient?",
+      "What are the dangers of sourcing GLP or metabolic compounds without physician guidance?",
     answer:
-      "It always starts with a thorough clinical evaluation — medical history, current symptoms, labs, and lifestyle factors. Peptide therapy is never one-size-fits-all. I look at what systems are under stress: Is the priority neurological repair? Hormonal balance? Immune regulation? Metabolic function? From there, we layer in the patient's goals and any contraindications. For some patients, a single peptide at a specific dosing protocol is appropriate. For others, a synergistic stack makes more sense. The key is that this decision must be made by a qualified physician who understands both the science and the individual patient — not an algorithm or a wellness trend.",
+      "Unregulated products may be mislabeled, impure, or improperly stored. Without medical oversight, patients risk drug interactions, incorrect dosing, and serious adverse events. We use compounding pharmacies operating under USP 503A or 503B standards with pharmaceutical-grade quality controls. GLP therapy is medicine and requires licensed prescriber oversight.",
   },
-  {
-    question: "Walk us through what actually happens in the body when peptides are introduced.",
-    answer:
-      "When a peptide is administered — whether by injection, orally, topically, or intranasally — it travels to its target receptor, binds to it, and initiates a cascade of biological responses. Depending on the peptide, this might mean stimulating growth hormone release, reducing cytokine-driven inflammation, accelerating tissue repair, enhancing mitochondrial function, or modulating neurotransmitter activity. The body already produces many of these peptides naturally, but levels decline with age, stress, illness, or injury. Therapeutic peptides essentially replenish or amplify signals the body already understands — which is why the tolerability profile tends to be favorable when used correctly.",
-  },
-  {
-    question:
-      "We're seeing peptides sold online and imported from other countries. What are the real dangers of sourcing peptides without physician guidance?",
-    answer:
-      "This is one of the most important conversations we can have right now. Peptides sourced from unregulated international suppliers or online research chemical markets carry serious risks. First, there is no guarantee of purity, sterility, or accurate dosing — contaminated or mislabeled compounds can cause infections, immune reactions, or systemic harm. Second, without a physician's evaluation, a patient has no way of knowing whether a given peptide is appropriate for their physiology, contraindicated with their medications, or dosed correctly for their goals. Third, many peptides require proper storage and handling — cold chain integrity matters. What you order online may have been compromised long before it reaches you. To meaningfully improve safety, patients should only utilize peptides sourced from a compounding pharmacy operating under USP 503A or 503B standards. These designations ensure that the facility is held to rigorous pharmaceutical-grade manufacturing requirements — including sterility testing, potency verification, and quality control oversight. A 503A pharmacy compounds for individual patient prescriptions, while a 503B outsourcing facility produces larger batches under FDA registration. Either pathway provides a level of accountability and traceability that no foreign or unregulated online source can match. The bottom line: peptide therapy is medicine. It requires medical oversight, pharmaceutical-grade sourcing from a licensed compounding facility, and individualized clinical judgment.",
-  },
-  {
-    question: "What is the difference between a GLP-1 and a peptide?",
-    answer:
-      "All GLP therapies in this class are peptides — but not all peptides are metabolic GLP agents. Glucagon-like peptide pathways are one specific hormone class produced naturally in the gut. They play a targeted role in regulating blood sugar, slowing digestion, and signaling fullness to the brain. The metabolic therapies we refer to as GLP 1, GLP 2, and GLP 3 are compounded pathways engineered to support and extend related signaling for metabolic and weight-related care under physician supervision. The broader world of peptide therapy encompasses thousands of different signaling molecules, each with distinct functions: tissue repair, immune modulation, hormone optimization, cognitive enhancement, sleep regulation, inflammation control, and much more. As a neurologist, the peptides I work with are primarily focused on brain health, neuroprotection, and the central nervous system — a very different clinical application than metabolic therapy, though both reflect the remarkable precision that peptide science offers.",
-  },
-];
-
-const COMPARISON_ROWS = [
-  { label: "Scope", peptides: "Thousands of types", glp1: "One specific hormone class" },
-  { label: "Function", peptides: "Varies widely", glp1: "Blood sugar, appetite, weight" },
-  { label: "Regulation", peptides: "Compounded / research", glp1: "FDA-approved drugs" },
-  { label: "Delivery", peptides: "Injection, oral, topical, nasal", glp1: "Injection or oral" },
-  { label: "Primary Use", peptides: "Recovery, brain, hormones, immunity", glp1: "Diabetes, obesity" },
 ];
 
 function FAQ() {
@@ -99,11 +84,7 @@ function FAQ() {
           Back to home
         </Link>
 
-        <img
-          src={kianLogo}
-          alt="KIAN Privé"
-          className="h-auto w-full max-w-[220px] object-contain"
-        />
+        <img src={kianLogo} alt="KIAN Privé" className="h-auto w-full max-w-[220px] object-contain" />
 
         <div className="mt-10 flex flex-col items-center">
           <div className="flex items-center gap-2">
@@ -120,7 +101,7 @@ function FAQ() {
             className="mt-3 max-w-lg text-center text-sm leading-relaxed text-foreground/80"
             style={{ fontFamily: '"Cormorant Garamond", serif' }}
           >
-            Expert peptide therapy Q&A with{" "}
+            Expert GLP therapy Q&A with{" "}
             <span className="text-foreground">Carmen Teresa Ramirez, M.D., M.Sc., M.B.A.</span>
             <br />
             Board Certified Neurologist
@@ -132,7 +113,7 @@ function FAQ() {
             {FAQS.map((qa, index) => (
               <article
                 key={index}
-                className="rounded-xl border border-primary/15 bg-card/60 p-5 shadow-[0_10px_30px_-20px_rgba(160,130,70,0.3)] sm:p-7"
+                className="rounded-xl border border-primary/15 bg-card/60 p-5 shadow-lg shadow-primary/10 sm:p-7"
               >
                 <h2
                   className="text-base font-medium leading-snug text-foreground sm:text-lg"
@@ -148,70 +129,6 @@ function FAQ() {
                 </p>
               </article>
             ))}
-          </div>
-        </section>
-
-        <section className="mt-14 w-full">
-          <div className="flex flex-col items-center">
-            <div className="h-px w-24 bg-primary/40" />
-            <h2
-              className="mt-8 text-center text-2xl text-foreground sm:text-3xl"
-              style={{ fontFamily: '"Cormorant Garamond", serif' }}
-            >
-              Peptides vs. GLP-1s — At a Glance
-            </h2>
-          </div>
-
-          <div className="mt-8 overflow-hidden rounded-xl border border-primary/15 shadow-[0_10px_30px_-20px_rgba(160,130,70,0.3)]">
-            <div className="-mx-1 overflow-x-auto overscroll-x-contain px-1">
-              <table className="w-full min-w-[600px] text-sm">
-                <thead>
-                  <tr className="border-b border-primary/15 bg-card/80">
-                    <th
-                      className="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-foreground/70 sm:px-6"
-                      style={{ fontFamily: '"Cormorant Garamond", serif' }}
-                    >
-                      &nbsp;
-                    </th>
-                    <th
-                      className="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-foreground sm:px-6"
-                      style={{ fontFamily: '"Cormorant Garamond", serif' }}
-                    >
-                      Peptides (General)
-                    </th>
-                    <th
-                      className="px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider text-foreground sm:px-6"
-                      style={{ fontFamily: '"Cormorant Garamond", serif' }}
-                    >
-                      GLP-1s
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {COMPARISON_ROWS.map((row, index) => (
-                    <tr
-                      key={row.label}
-                      className={
-                        index % 2 === 0 ? "bg-card/30" : "bg-card/60"
-                      }
-                    >
-                      <td
-                        className="px-4 py-3 font-medium text-foreground sm:px-6"
-                        style={{ fontFamily: '"Cormorant Garamond", serif' }}
-                      >
-                        {row.label}
-                      </td>
-                      <td className="px-4 py-3 text-foreground/85 sm:px-6">
-                        {row.peptides}
-                      </td>
-                      <td className="px-4 py-3 text-foreground/85 sm:px-6">
-                        {row.glp1}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
           </div>
         </section>
 

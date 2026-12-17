@@ -567,7 +567,7 @@ export function ProviderConnectForm({ referredBy = "" }: { referredBy?: string }
                 rows={3}
               />
             </Field>
-            <Field id="supplementsPeptides" label="Supplements & Peptides Currently in Use">
+            <Field id="supplementsPeptides" label="Supplements & GLP Therapies Currently in Use">
               <textarea
                 id="supplementsPeptides"
                 className={textareaClass}
@@ -741,7 +741,7 @@ export function ProviderConnectForm({ referredBy = "" }: { referredBy?: string }
             </div>
             <Field
               id="glpSideEffects"
-              label="Side effects or notable experience with prior GLP / peptide therapy"
+              label="Side effects or notable experience with prior GLP therapy"
             >
               <textarea
                 id="glpSideEffects"
@@ -862,7 +862,7 @@ export function ProviderConnectForm({ referredBy = "" }: { referredBy?: string }
 
             <fieldset className="space-y-3">
               <legend className={labelClass}>
-                Allergic reaction to any medication, supplement, or peptide?
+                Allergic reaction to any medication or supplement?
               </legend>
               <div className="flex gap-4">
                 {(["Yes", "No"] as const).map((opt) => (
@@ -902,7 +902,7 @@ export function ProviderConnectForm({ referredBy = "" }: { referredBy?: string }
                   plan.
                 </li>
                 <li>
-                  Peptide therapies are provided only under licensed physician oversight after clinical
+                  GLP therapies are provided only under licensed physician oversight after clinical
                   evaluation.
                 </li>
                 <li>
